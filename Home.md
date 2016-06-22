@@ -9,6 +9,3 @@ $19 Billion Dollar acquisition of whatsapp with facebook is happened because of 
 ![](http://3.bp.blogspot.com/-yPOqDn6OFwo/UqSelwb6R8I/AAAAAAAAAhw/P42bDFaffjg/s1600/cp.png)
 
 Above picture represent that content provider is using to  connect with the database from activity. It is use to update, insert,delete and query the value from table of database.
-  <provider
-            android:authorities="com.example.provider.College"
-android:name=".StudentProvider"/>
